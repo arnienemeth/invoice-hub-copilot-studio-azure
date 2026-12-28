@@ -1,0 +1,178 @@
+invoice_number,customer,customer_email,issue_date,due_date,amount_eur,paid_date,paid_amount_eur
+FV20260001,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-01-20,2026-02-03,4520.27,2026-02-04,4520.27
+FV20260002,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-02-08,2026-02-22,4733.46,2026-02-19,4733.46
+FV20260003,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-03-18,2026-04-01,5809.28,2026-04-03,5809.28
+FV20260004,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-03-25,2026-04-08,6225.78,2026-04-05,6225.78
+FV20260005,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-04-21,2026-05-05,5179.76,2026-05-07,5179.76
+FV20260006,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-05-13,2026-05-27,6605.20,2026-05-27,6605.20
+FV20260007,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-06-13,2026-06-27,5824.11,2026-06-26,5824.11
+FV20260008,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-06-10,2026-06-24,5956.10,2026-06-25,5956.10
+FV20260009,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-07-25,2026-08-08,6435.35,2026-08-05,6435.35
+FV20260010,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-07-23,2026-08-06,2690.37,2026-08-08,2690.37
+FV20260011,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-08-01,2026-08-15,4514.31,2026-08-15,4514.31
+FV20260012,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-09-16,2026-09-30,8888.03,2026-09-29,8888.03
+FV20260013,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-09-14,2026-09-28,7558.83,2026-09-29,7558.83
+FV20260014,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-10-11,2026-10-25,5544.64,2026-10-24,5544.64
+FV20260015,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-10-06,2026-10-20,3480.38,2026-10-19,3480.38
+FV20260016,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-11-15,2026-11-29,8663.92,2026-11-29,8663.92
+FV20260017,AutoParts Trnava s.r.o.,billing@autoparts.example,2026-12-03,2026-12-17,1395.00,2026-12-19,1395.00
+FV20260018,Mestský podnik služieb Trnava,billing@mestsky.example,2026-01-12,2026-01-26,1889.05,2026-01-26,1889.05
+FV20260019,Mestský podnik služieb Trnava,billing@mestsky.example,2026-02-23,2026-03-09,5748.19,2026-03-08,5748.19
+FV20260020,Mestský podnik služieb Trnava,billing@mestsky.example,2026-03-08,2026-03-22,3728.30,2026-03-22,3728.30
+FV20260021,Mestský podnik služieb Trnava,billing@mestsky.example,2026-03-10,2026-03-24,8339.75,2026-03-23,8339.75
+FV20260022,Mestský podnik služieb Trnava,billing@mestsky.example,2026-04-25,2026-05-09,5528.61,2026-05-10,5528.61
+FV20260023,Mestský podnik služieb Trnava,billing@mestsky.example,2026-05-13,2026-05-27,2182.58,2026-05-29,2182.58
+FV20260024,Mestský podnik služieb Trnava,billing@mestsky.example,2026-06-24,2026-07-08,7879.58,2026-07-07,7879.58
+FV20260025,Mestský podnik služieb Trnava,billing@mestsky.example,2026-06-18,2026-07-02,914.74,2026-07-03,914.74
+FV20260026,Mestský podnik služieb Trnava,billing@mestsky.example,2026-07-24,2026-08-07,5955.81,2026-08-06,5955.81
+FV20260027,Mestský podnik služieb Trnava,billing@mestsky.example,2026-08-17,2026-08-31,4689.17,2026-08-31,4689.17
+FV20260028,Mestský podnik služieb Trnava,billing@mestsky.example,2026-09-21,2026-10-05,5565.16,2026-10-05,5565.16
+FV20260029,Mestský podnik služieb Trnava,billing@mestsky.example,2026-10-06,2026-10-20,6989.09,2026-10-21,6989.09
+FV20260030,Mestský podnik služieb Trnava,billing@mestsky.example,2026-11-21,2026-12-05,6637.16,2026-12-05,6637.16
+FV20260031,Mestský podnik služieb Trnava,billing@mestsky.example,2026-12-09,2026-12-23,3357.73,2026-12-22,3357.73
+FV20260032,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-01-15,2026-01-29,2785.67,2026-01-29,2785.67
+FV20260033,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-02-17,2026-03-03,3661.80,2026-02-28,3661.80
+FV20260034,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-02-03,2026-02-17,6348.77,2026-02-17,6348.77
+FV20260035,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-03-02,2026-03-16,861.54,2026-03-18,861.54
+FV20260036,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-03-11,2026-03-25,2706.30,2026-03-26,2706.30
+FV20260037,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-04-18,2026-05-02,5002.41,2026-05-02,5002.41
+FV20260038,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-05-15,2026-05-29,3836.62,2026-05-30,3836.62
+FV20260039,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-06-17,2026-07-01,7467.92,2026-06-28,7467.92
+FV20260040,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-07-07,2026-07-21,8492.58,2026-07-20,8492.58
+FV20260041,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-06-30,2026-07-14,6560.83,2026-07-13,6560.83
+FV20260042,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-08-04,2026-08-18,4303.02,2026-08-18,4303.02
+FV20260043,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-09-20,2026-10-04,2366.84,2026-10-04,2366.84
+FV20260044,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-08-30,2026-09-13,7012.51,2026-09-14,7012.51
+FV20260045,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-10-01,2026-10-15,6244.75,2026-10-14,6244.75
+FV20260046,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-11-11,2026-11-25,2282.65,2026-11-22,2282.65
+FV20260047,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-12-02,2026-12-16,8606.53,2026-12-15,8606.53
+FV20260048,Tech Hub Bratislava s.r.o.,billing@tech.example,2026-12-10,2026-12-24,2073.67,,
+FV20260049,Agro Záhorie a.s.,billing@agro.example,2026-01-10,2026-01-24,8957.16,2026-01-26,8957.16
+FV20260050,Agro Záhorie a.s.,billing@agro.example,2026-01-18,2026-02-01,7609.59,2026-02-08,7609.59
+FV20260051,Agro Záhorie a.s.,billing@agro.example,2026-02-23,2026-03-09,3530.49,2026-03-18,3530.49
+FV20260052,Agro Záhorie a.s.,billing@agro.example,2026-03-02,2026-03-16,6727.43,2026-03-27,6727.43
+FV20260053,Agro Záhorie a.s.,billing@agro.example,2026-04-14,2026-04-28,4457.15,2026-05-03,4457.15
+FV20260054,Agro Záhorie a.s.,billing@agro.example,2026-05-18,2026-06-01,3634.51,2026-06-08,3634.51
+FV20260055,Agro Záhorie a.s.,billing@agro.example,2026-05-15,2026-05-29,6294.49,2026-06-10,6294.49
+FV20260056,Agro Záhorie a.s.,billing@agro.example,2026-06-14,2026-06-28,7273.77,2026-07-06,7273.77
+FV20260057,Agro Záhorie a.s.,billing@agro.example,2026-07-24,2026-08-07,1041.74,2026-08-15,1041.74
+FV20260058,Agro Záhorie a.s.,billing@agro.example,2026-08-21,2026-09-04,3678.66,2026-09-06,3678.66
+FV20260059,Agro Záhorie a.s.,billing@agro.example,2026-09-06,2026-09-20,2878.73,2026-09-27,2878.73
+FV20260060,Agro Záhorie a.s.,billing@agro.example,2026-10-05,2026-10-19,2922.27,2026-10-29,2922.27
+FV20260061,Agro Záhorie a.s.,billing@agro.example,2026-11-02,2026-11-16,4846.63,2026-11-22,4846.63
+FV20260062,Agro Záhorie a.s.,billing@agro.example,2026-12-19,2027-01-02,4832.91,,
+FV20260063,Agro Záhorie a.s.,billing@agro.example,2026-11-27,2026-12-11,4231.42,2026-12-15,4231.42
+FV20260064,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-01-05,2026-01-19,593.50,2026-01-24,593.50
+FV20260065,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-02-12,2026-02-26,3098.50,2026-02-28,3098.50
+FV20260066,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-03-13,2026-03-27,6163.51,2026-04-08,6163.51
+FV20260067,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-03-21,2026-04-04,4371.20,2026-04-08,4371.20
+FV20260068,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-04-14,2026-04-28,4275.06,2026-05-04,4275.06
+FV20260069,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-04-22,2026-05-06,3516.87,2026-05-17,3516.87
+FV20260070,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-05-10,2026-05-24,644.15,2026-06-02,644.15
+FV20260071,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-06-16,2026-06-30,6332.35,2026-07-02,6332.35
+FV20260072,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-06-01,2026-06-15,5201.32,2026-06-20,5201.32
+FV20260073,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-07-20,2026-08-03,3135.46,2026-08-11,3135.46
+FV20260074,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-08-12,2026-08-26,4304.67,2026-09-03,4304.67
+FV20260075,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-08-31,2026-09-14,4950.81,2026-09-18,4950.81
+FV20260076,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-10-23,2026-11-06,4900.00,2026-11-08,4900.00
+FV20260077,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-11-09,2026-11-23,5285.01,2026-11-27,5285.01
+FV20260078,BuildStav Nitra s.r.o.,billing@buildstav.example,2026-12-10,2026-12-24,6244.91,,
+FV20260079,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-01-17,2026-02-16,6058.99,2026-04-19,6058.99
+FV20260080,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-02-12,2026-03-14,2192.64,2026-05-10,2192.64
+FV20260081,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-02-12,2026-03-14,6782.75,2026-04-29,6782.75
+FV20260082,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-03-24,2026-04-23,2236.71,2026-06-01,2236.71
+FV20260083,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-04-07,2026-05-07,1017.64,2026-06-20,1017.64
+FV20260084,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-05-22,2026-06-21,3578.13,2026-08-10,3578.13
+FV20260085,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-05-08,2026-06-07,477.03,2026-07-12,477.03
+FV20260086,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-06-07,2026-07-07,4948.58,2026-07-28,4948.58
+FV20260087,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-06-07,2026-07-07,3955.01,2026-08-16,3955.01
+FV20260088,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-07-05,2026-08-04,805.23,2026-10-06,805.23
+FV20260089,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-08-23,2026-09-22,6698.03,2026-11-05,6698.03
+FV20260090,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-09-14,2026-10-14,7381.68,2026-12-06,7381.68
+FV20260091,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-10-23,2026-11-22,8089.98,,
+FV20260092,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-11-08,2026-12-08,2829.97,,
+FV20260093,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-12-14,2027-01-13,2574.42,,
+FV20260094,Stavebniny Váh s.r.o.,billing@stavebniny.example,2026-12-18,2027-01-17,5762.54,,
+FV20260095,Gastro Trnava s.r.o.,billing@gastro.example,2026-01-03,2026-02-02,8639.08,2026-03-17,8639.08
+FV20260096,Gastro Trnava s.r.o.,billing@gastro.example,2026-02-01,2026-03-03,7426.84,2026-05-05,7426.84
+FV20260097,Gastro Trnava s.r.o.,billing@gastro.example,2026-03-06,2026-04-05,1787.93,2026-05-24,1787.93
+FV20260098,Gastro Trnava s.r.o.,billing@gastro.example,2026-04-11,2026-05-11,8118.45,2026-06-02,8118.45
+FV20260099,Gastro Trnava s.r.o.,billing@gastro.example,2026-05-16,2026-06-15,3238.22,2026-08-14,3238.22
+FV20260100,Gastro Trnava s.r.o.,billing@gastro.example,2026-06-14,2026-07-14,474.75,2026-08-30,474.75
+FV20260101,Gastro Trnava s.r.o.,billing@gastro.example,2026-06-17,2026-07-17,2341.57,2026-08-11,2341.57
+FV20260102,Gastro Trnava s.r.o.,billing@gastro.example,2026-07-25,2026-08-24,829.84,2026-10-05,829.84
+FV20260103,Gastro Trnava s.r.o.,billing@gastro.example,2026-08-02,2026-09-01,2835.62,2026-09-28,2835.62
+FV20260104,Gastro Trnava s.r.o.,billing@gastro.example,2026-08-18,2026-09-17,4550.43,2026-10-30,4550.43
+FV20260105,Gastro Trnava s.r.o.,billing@gastro.example,2026-09-11,2026-10-11,4645.40,2026-11-22,4645.40
+FV20260106,Gastro Trnava s.r.o.,billing@gastro.example,2026-10-17,2026-11-16,2398.23,,
+FV20260107,Gastro Trnava s.r.o.,billing@gastro.example,2026-11-10,2026-12-10,5707.98,,
+FV20260108,Gastro Trnava s.r.o.,billing@gastro.example,2026-12-04,2027-01-03,1955.01,,
+FV20260109,Gastro Trnava s.r.o.,billing@gastro.example,2026-12-19,2027-01-18,6400.81,,
+FV20260110,EuroFix s.r.o.,billing@eurofix.example,2026-01-21,2026-02-20,8534.13,2026-02-20,8534.13
+FV20260111,EuroFix s.r.o.,billing@eurofix.example,2026-02-12,2026-03-14,1853.44,2026-03-14,1853.44
+FV20260112,EuroFix s.r.o.,billing@eurofix.example,2026-02-21,2026-03-23,4385.08,2026-03-26,4385.08
+FV20260113,EuroFix s.r.o.,billing@eurofix.example,2026-03-22,2026-04-21,8760.47,2026-04-22,8760.47
+FV20260114,EuroFix s.r.o.,billing@eurofix.example,2026-03-26,2026-04-25,2575.78,2026-04-25,2575.78
+FV20260115,EuroFix s.r.o.,billing@eurofix.example,2026-04-11,2026-05-11,5104.39,2026-05-13,5104.39
+FV20260116,EuroFix s.r.o.,billing@eurofix.example,2026-04-11,2026-05-11,6880.68,2026-05-13,6880.68
+FV20260117,EuroFix s.r.o.,billing@eurofix.example,2026-05-14,2026-06-13,8238.07,2026-06-16,8238.07
+FV20260118,EuroFix s.r.o.,billing@eurofix.example,2026-05-31,2026-06-30,6724.09,2026-07-03,6724.09
+FV20260119,EuroFix s.r.o.,billing@eurofix.example,2026-07-01,2026-07-31,2983.09,2026-08-07,2983.09
+FV20260120,EuroFix s.r.o.,billing@eurofix.example,2026-08-09,2026-09-08,3884.71,2026-09-25,3884.71
+FV20260121,EuroFix s.r.o.,billing@eurofix.example,2026-08-29,2026-09-28,5407.56,2026-10-13,5407.56
+FV20260122,EuroFix s.r.o.,billing@eurofix.example,2026-09-07,2026-10-07,7627.03,2026-10-22,7627.03
+FV20260123,EuroFix s.r.o.,billing@eurofix.example,2026-10-03,2026-11-02,8445.14,2026-11-21,8445.14
+FV20260124,EuroFix s.r.o.,billing@eurofix.example,2026-09-28,2026-10-28,3311.25,2026-11-15,3311.25
+FV20260125,EuroFix s.r.o.,billing@eurofix.example,2026-10-30,2026-11-29,6315.59,,
+FV20260126,EuroFix s.r.o.,billing@eurofix.example,2026-11-14,2026-12-14,2525.97,,
+FV20260127,EuroFix s.r.o.,billing@eurofix.example,2026-11-29,2026-12-29,8686.69,,
+FV20260128,Komfort Okná s.r.o.,billing@komfort.example,2026-01-25,2026-02-24,2216.59,2026-02-27,2216.59
+FV20260129,Komfort Okná s.r.o.,billing@komfort.example,2026-01-21,2026-02-20,2827.76,2026-02-22,2827.76
+FV20260130,Komfort Okná s.r.o.,billing@komfort.example,2026-02-08,2026-03-10,5884.25,2026-03-12,5884.25
+FV20260131,Komfort Okná s.r.o.,billing@komfort.example,2026-02-05,2026-03-07,6660.54,2026-03-08,6660.54
+FV20260132,Komfort Okná s.r.o.,billing@komfort.example,2026-03-25,2026-04-24,5720.67,2026-04-27,5720.67
+FV20260133,Komfort Okná s.r.o.,billing@komfort.example,2026-03-13,2026-04-12,3287.03,2026-04-14,3287.03
+FV20260134,Komfort Okná s.r.o.,billing@komfort.example,2026-04-12,2026-05-12,5217.29,2026-05-12,5217.29
+FV20260135,Komfort Okná s.r.o.,billing@komfort.example,2026-04-17,2026-05-17,7516.36,2026-05-20,7516.36
+FV20260136,Komfort Okná s.r.o.,billing@komfort.example,2026-05-23,2026-06-22,8395.55,2026-06-25,8395.55
+FV20260137,Komfort Okná s.r.o.,billing@komfort.example,2026-05-26,2026-06-25,1706.89,2026-06-25,1706.89
+FV20260138,Komfort Okná s.r.o.,billing@komfort.example,2026-06-07,2026-07-07,1386.13,2026-07-10,1386.13
+FV20260139,Komfort Okná s.r.o.,billing@komfort.example,2026-07-16,2026-08-15,8351.94,2026-08-22,8351.94
+FV20260140,Komfort Okná s.r.o.,billing@komfort.example,2026-08-21,2026-09-20,1707.70,2026-10-02,1707.70
+FV20260141,Komfort Okná s.r.o.,billing@komfort.example,2026-09-01,2026-10-01,8251.16,2026-10-28,8251.16
+FV20260142,Komfort Okná s.r.o.,billing@komfort.example,2026-09-21,2026-10-21,8407.16,2026-11-09,8407.16
+FV20260143,Komfort Okná s.r.o.,billing@komfort.example,2026-10-10,2026-11-09,3833.80,2026-12-14,3833.80
+FV20260144,Komfort Okná s.r.o.,billing@komfort.example,2026-11-13,2026-12-13,495.59,,
+FV20260145,Komfort Okná s.r.o.,billing@komfort.example,2026-12-06,2027-01-05,7703.42,,
+FV20260146,Danubia Logistics s.r.o.,billing@danubia.example,2026-01-25,2026-02-24,511.87,2026-02-24,511.87
+FV20260147,Danubia Logistics s.r.o.,billing@danubia.example,2026-02-22,2026-03-24,3681.36,2026-03-21,3681.36
+FV20260148,Danubia Logistics s.r.o.,billing@danubia.example,2026-03-05,2026-04-04,992.09,2026-04-03,992.09
+FV20260149,Danubia Logistics s.r.o.,billing@danubia.example,2026-04-12,2026-05-12,7888.40,2026-05-14,7888.40
+FV20260150,Danubia Logistics s.r.o.,billing@danubia.example,2026-05-18,2026-06-17,3829.98,2026-06-14,3829.98
+FV20260151,Danubia Logistics s.r.o.,billing@danubia.example,2026-05-22,2026-06-21,3253.43,2026-06-21,3253.43
+FV20260152,Danubia Logistics s.r.o.,billing@danubia.example,2026-06-24,2026-07-24,436.45,2026-07-26,436.45
+FV20260153,Danubia Logistics s.r.o.,billing@danubia.example,2026-06-12,2026-07-12,3704.17,2026-07-11,3704.17
+FV20260154,Danubia Logistics s.r.o.,billing@danubia.example,2026-06-30,2026-07-30,3703.80,2026-08-01,3703.80
+FV20260155,Danubia Logistics s.r.o.,billing@danubia.example,2026-07-02,2026-08-01,1402.73,2026-08-02,1402.73
+FV20260156,Danubia Logistics s.r.o.,billing@danubia.example,2026-08-03,2026-09-02,4641.89,2026-09-02,4641.89
+FV20260157,Danubia Logistics s.r.o.,billing@danubia.example,2026-09-16,2026-10-16,4035.92,2026-10-16,4035.92
+FV20260158,Danubia Logistics s.r.o.,billing@danubia.example,2026-10-11,2026-11-10,6006.29,2026-11-09,6006.29
+FV20260159,Danubia Logistics s.r.o.,billing@danubia.example,2026-11-12,2026-12-12,4658.88,2026-12-12,4658.88
+FV20260160,Danubia Logistics s.r.o.,billing@danubia.example,2026-12-13,2027-01-12,2422.23,,
+FV20260161,MetalForm Senica s.r.o.,billing@metalform.example,2026-01-17,2026-02-16,2240.42,2026-02-22,2240.42
+FV20260162,MetalForm Senica s.r.o.,billing@metalform.example,2026-02-23,2026-03-25,6054.76,2026-03-31,6054.76
+FV20260163,MetalForm Senica s.r.o.,billing@metalform.example,2026-03-02,2026-04-01,4404.60,2026-04-03,4404.60
+FV20260164,MetalForm Senica s.r.o.,billing@metalform.example,2026-04-07,2026-05-07,2214.00,2026-05-10,2214.00
+FV20260165,MetalForm Senica s.r.o.,billing@metalform.example,2026-05-22,2026-06-21,5833.61,2026-07-02,5833.61
+FV20260166,MetalForm Senica s.r.o.,billing@metalform.example,2026-06-12,2026-07-12,1515.57,2026-07-23,1515.57
+FV20260167,MetalForm Senica s.r.o.,billing@metalform.example,2026-06-19,2026-07-19,1905.09,2026-07-30,1905.09
+FV20260168,MetalForm Senica s.r.o.,billing@metalform.example,2026-07-06,2026-08-05,7980.88,2026-08-16,7980.88
+FV20260169,MetalForm Senica s.r.o.,billing@metalform.example,2026-08-12,2026-09-11,7660.36,2026-09-19,7660.36
+FV20260170,MetalForm Senica s.r.o.,billing@metalform.example,2026-08-18,2026-09-17,5485.46,2026-09-19,5485.46
+FV20260171,MetalForm Senica s.r.o.,billing@metalform.example,2026-09-07,2026-10-07,1011.87,2026-10-10,1011.87
+FV20260172,MetalForm Senica s.r.o.,billing@metalform.example,2026-09-12,2026-10-12,595.46,2026-10-22,595.46
+FV20260173,MetalForm Senica s.r.o.,billing@metalform.example,2026-09-29,2026-10-29,7271.95,2026-11-06,7271.95
+FV20260174,MetalForm Senica s.r.o.,billing@metalform.example,2026-11-10,2026-12-10,1399.62,2026-12-15,1399.62
+FV20260175,MetalForm Senica s.r.o.,billing@metalform.example,2026-11-30,2026-12-30,4740.91,,
+FV20260176,Pivovar Hlohovec s.r.o.,billing@pivovar.example,2026-11-15,2026-11-29,1896.80,2026-11-30,1896.80
+FV20260177,Pivovar Hlohovec s.r.o.,billing@pivovar.example,2026-12-14,2026-12-28,7186.36,,

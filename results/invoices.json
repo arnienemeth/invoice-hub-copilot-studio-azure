@@ -1,0 +1,2630 @@
+[
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "ElektroMat s.r.o.",
+  "vendor_vat_id": "SK2024540232",
+  "vendor_ico": null,
+  "customer_vat_id": "2120654321",
+  "invoice_number": "2026700242",
+  "issue_date": "2026-11-29",
+  "due_date": "2026-12-13",
+  "iban": "SK8302000000001058258947",
+  "net": "370.00",
+  "vat": "85.10",
+  "total": "455.10",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Elektroinstalačný materiál - káble CYKY 3x",
+    "qty": "200.00",
+    "price": "1.85",
+    "amount": "370.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-001_ElektroMat.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "ElektroMat s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "501",
+  "issues": [],
+  "ai": {
+   "id": "INV-001_ElektroMat.pdf",
+   "cost_center": "VYR",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Production material like cables consumed by production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "501"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "SlovEnergia a.s.",
+  "vendor_vat_id": "SK2064503790",
+  "vendor_ico": null,
+  "customer_vat_id": "2120654321",
+  "invoice_number": "2026401254",
+  "issue_date": "2026-10-22",
+  "due_date": "2026-11-05",
+  "iban": "SK7309000000002712665963",
+  "net": "2087.40",
+  "vat": "480.10",
+  "total": "2567.50",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Dodávka elektriny - mesačná záloha",
+    "qty": "1.00",
+    "price": "2087.40",
+    "amount": "2087.40"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-002_SlovEnergia.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "SlovEnergia a.s.",
+  "default_cost_center": "VYR",
+  "default_account": "502",
+  "issues": [],
+  "ai": {
+   "id": "INV-002_SlovEnergia.pdf",
+   "cost_center": "VYR",
+   "account": "502",
+   "confidence": 1,
+   "reason": "Electricity energy consumed by production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "502"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "CloudNet Slovakia s.r.o.",
+  "vendor_vat_id": "SK2056674234",
+  "vendor_ico": "49976191",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026602980",
+  "issue_date": "2026-11-15",
+  "due_date": "2026-12-15",
+  "iban": "SK1009000000002188337768",
+  "net": "610.03",
+  "vat": "140.31",
+  "total": "750.34",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Cloud hosting – virtuálne servery",
+    "qty": "1.00",
+    "price": "222.99",
+    "amount": "222.99"
+   },
+   {
+    "desc": "Zálohovanie dát 2 TB",
+    "qty": "1.00",
+    "price": "387.04",
+    "amount": "387.04"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-003_CloudNet_Slovakia.xml",
+  "supplier_match": "vat_id",
+  "supplier": "CloudNet Slovakia s.r.o.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-003_CloudNet_Slovakia.xml",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Cloud hosting and data backup services for IT."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "KancelPlus s.r.o.",
+  "vendor_vat_id": "SK2091824960",
+  "vendor_ico": "32570984",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026303941",
+  "issue_date": "2026-11-07",
+  "due_date": "2026-11-21",
+  "iban": "SK4511000000002297778568",
+  "net": "256.50",
+  "vat": "59.00",
+  "total": "265.50",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Kancelársky papier A4, 80 g",
+    "qty": "5.00",
+    "price": "3.90",
+    "amount": "19.50"
+   },
+   {
+    "desc": "Tonery HP 59A",
+    "qty": "3.00",
+    "price": "79.00",
+    "amount": "237.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-004_KancelPlus.xml",
+  "supplier_match": "vat_id",
+  "supplier": "KancelPlus s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "501",
+  "issues": [
+   {
+    "code": "WRONG_TOTAL",
+    "message": "Net 256.50 + VAT 59.00 = 315.50, but invoice total is 265.50",
+    "severity": "high"
+   }
+  ],
+  "ai": {
+   "id": "INV-004_KancelPlus.xml",
+   "cost_center": "ADM",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Office supplies like paper and toner consumed by administration."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "501"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "AutoServis Žilina s.r.o.",
+  "vendor_vat_id": "SK2044185988",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026504330",
+  "issue_date": "2026-10-14",
+  "due_date": "2026-10-28",
+  "iban": "SK2811000000002826606675",
+  "net": "478.83",
+  "vat": "110.13",
+  "total": "588.96",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Servisná prehliadka - Škoda Octavia",
+    "qty": "1.00",
+    "price": "406.03",
+    "amount": "406.03"
+   },
+   {
+    "desc": "Výmena zimných pneumatík",
+    "qty": "1.00",
+    "price": "72.80",
+    "amount": "72.80"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-005_AutoServis_Žilina_SCAN.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "AutoServis Žilina s.r.o.",
+  "default_cost_center": "OBCH",
+  "default_account": "511",
+  "issues": [],
+  "ai": {
+   "id": "INV-005_AutoServis_Žilina_SCAN.pdf",
+   "cost_center": "OBCH",
+   "account": "511",
+   "confidence": 1,
+   "reason": "Car service and tire change for company cars used by sales."
+  },
+  "final_cost_center": "OBCH",
+  "final_account": "511"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "CleanPro s.r.o.",
+  "vendor_vat_id": "SK2031006419",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026705879",
+  "issue_date": "2026-10-06",
+  "due_date": "2026-10-20",
+  "iban": "SK1811000000004618310830",
+  "net": "640.00",
+  "vat": "147.20",
+  "total": "787.20",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Upratovanie kancelárií - mesačný paušál",
+    "qty": "1.00",
+    "price": "640.00",
+    "amount": "640.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-006_CleanPro.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "CleanPro s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-006_CleanPro.pdf",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Office cleaning service consumed by administration."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "TeleSpoj a.s.",
+  "vendor_vat_id": "SK2039457980",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026406783",
+  "issue_date": "2026-11-21",
+  "due_date": "2026-12-05",
+  "iban": "SK6475000000002638142232",
+  "net": "778.17",
+  "vat": "178.98",
+  "total": "957.15",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Mobilné služby - firemný paušál",
+    "qty": "1.00",
+    "price": "238.82",
+    "amount": "238.82"
+   },
+   {
+    "desc": "Internet 1 Gb/s",
+    "qty": "1.00",
+    "price": "539.35",
+    "amount": "539.35"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-007_TeleSpoj.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "TeleSpoj a.s.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-007_TeleSpoj.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Telecom and internet services consumed by IT."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Hlohovec s.r.o.",
+  "vendor_vat_id": "SK2072834133",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026307644",
+  "issue_date": "2026-11-04",
+  "due_date": "2026-12-04",
+  "iban": "SK1111000000003636115146",
+  "net": "187.50",
+  "vat": "43.13",
+  "total": "230.63",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Oprava CNC frézky - práca technika",
+    "qty": "3.00",
+    "price": "38.00",
+    "amount": "114.00"
+   },
+   {
+    "desc": "Náhradné diely - ložiská",
+    "qty": "3.00",
+    "price": "24.50",
+    "amount": "73.50"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-008_Strojservis_Hlohovec.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Strojservis Hlohovec s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "511",
+  "issues": [],
+  "ai": {
+   "id": "INV-008_Strojservis_Hlohovec.pdf",
+   "cost_center": "VYR",
+   "account": "511",
+   "confidence": 1,
+   "reason": "Machine repair and spare parts consumed by production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "511"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Hotel Tatry Business s.r.o.",
+  "vendor_vat_id": "SK2035696733",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026608527",
+  "issue_date": "2026-12-09",
+  "due_date": "2026-12-16",
+  "iban": "SK3411000000003043690239",
+  "net": "267.00",
+  "vat": "53.40",
+  "total": "320.40",
+  "vat_rate": "20.00",
+  "lines": [
+   {
+    "desc": "Ubytovanie - obchodná cesta",
+    "qty": "3.00",
+    "price": "89.00",
+    "amount": "267.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-009_Hotel_Tatry_Business.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Hotel Tatry Business s.r.o.",
+  "default_cost_center": "OBCH",
+  "default_account": "512",
+  "issues": [
+   {
+    "code": "WRONG_VAT_RATE",
+    "message": "VAT rate 20.00 % is not a valid Slovak rate (23/19/5/0 %)",
+    "severity": "high"
+   }
+  ],
+  "ai": {
+   "id": "INV-009_Hotel_Tatry_Business.pdf",
+   "cost_center": "OBCH",
+   "account": "512",
+   "confidence": 1,
+   "reason": "Hotel accommodation for sales business trip."
+  },
+  "final_cost_center": "OBCH",
+  "final_account": "512"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "Gastro Event s.r.o.",
+  "vendor_vat_id": "SK2080484040",
+  "vendor_ico": "33295517",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026809495",
+  "issue_date": "2026-10-26",
+  "due_date": "2026-11-09",
+  "iban": "SK0311000000004272958023",
+  "net": "532.99",
+  "vat": "122.59",
+  "total": "655.58",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Catering – stretnutie so zákazníkom",
+    "qty": "1.00",
+    "price": "532.99",
+    "amount": "532.99"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-010_Gastro_Event.xml",
+  "supplier_match": "vat_id",
+  "supplier": "Gastro Event s.r.o.",
+  "default_cost_center": "OBCH",
+  "default_account": "513",
+  "issues": [],
+  "ai": {
+   "id": "INV-010_Gastro_Event.xml",
+   "cost_center": "OBCH",
+   "account": "513",
+   "confidence": 1,
+   "reason": "Customer meeting catering consumed by sales."
+  },
+  "final_cost_center": "OBCH",
+  "final_account": "513"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Účtovníctvo Plus s.r.o.",
+  "vendor_vat_id": "SK2061780955",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026410249",
+  "issue_date": "2026-10-25",
+  "due_date": "2026-11-08",
+  "iban": "SK1702000000004261372310",
+  "net": "390.00",
+  "vat": "89.70",
+  "total": "479.70",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Vedenie účtovníctva - mesačný paušál",
+    "qty": "1.00",
+    "price": "390.00",
+    "amount": "390.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-011_Účtovníctvo_Plus.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Účtovníctvo Plus s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-011_Účtovníctvo_Plus.pdf",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Accounting service consumed by administration department."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "Chemika Slovakia s.r.o.",
+  "vendor_vat_id": "SK2046621819",
+  "vendor_ico": "49726955",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026811977",
+  "issue_date": "2026-11-12",
+  "due_date": "2026-12-12",
+  "iban": "SK4202000000001337604456",
+  "net": "817.60",
+  "vat": "188.05",
+  "total": "1005.65",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Priemyselné mazivo 20 l",
+    "qty": "12.00",
+    "price": "64.00",
+    "amount": "768.00"
+   },
+   {
+    "desc": "Čistiace prostriedky",
+    "qty": "4.00",
+    "price": "12.40",
+    "amount": "49.60"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-012_Chemika_Slovakia.xml",
+  "supplier_match": "vat_id",
+  "supplier": "Chemika Slovakia s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "501",
+  "issues": [],
+  "ai": {
+   "id": "INV-012_Chemika_Slovakia.xml",
+   "cost_center": "VYR",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Industrial lubricant and cleaning materials used in production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "501"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Logistika Váh s.r.o.",
+  "vendor_vat_id": "SK2019159961",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026212286",
+  "issue_date": "2026-10-07",
+  "due_date": "2026-11-06",
+  "iban": "SK9383600000005675491100",
+  "net": "8400.00",
+  "vat": "1932.00",
+  "total": "10332.00",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Preprava tovaru - kamión Trnava-Brno",
+    "qty": "20.00",
+    "price": "420.00",
+    "amount": "8400.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-013_Logistika_Váh.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Logistika Váh s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "518",
+  "issues": [
+   {
+    "code": "IBAN_CHANGED",
+    "message": "IBAN SK9383600000005675491100 differs from known supplier IBAN – possible fraud, verify by phone",
+    "severity": "critical"
+   }
+  ],
+  "ai": {
+   "id": "INV-013_Logistika_Váh.pdf",
+   "cost_center": "VYR",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Freight of goods related to production logistics."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "SecureGuard SBS s.r.o.",
+  "vendor_vat_id": "SK2025581669",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026313438",
+  "issue_date": "2026-12-04",
+  "due_date": "2026-12-18",
+  "iban": "SK2956000000003706824496",
+  "net": "1450.00",
+  "vat": "333.50",
+  "total": "1783.50",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Strážna služba - objekt Priemyselná",
+    "qty": "1.00",
+    "price": "1450.00",
+    "amount": "1450.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-014_SecureGuard_SBS.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "SecureGuard SBS s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-014_SecureGuard_SBS.pdf",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Security guard service consumed by administration."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "SoftLicence s.r.o.",
+  "vendor_vat_id": "SK2082200537",
+  "vendor_ico": "30947107",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026314196",
+  "issue_date": "2026-11-06",
+  "due_date": "2026-11-20",
+  "iban": "SK8756000000003692677651",
+  "net": "234.00",
+  "vat": "53.82",
+  "total": "287.82",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Licencie Microsoft 365 Business Standard",
+    "qty": "20.00",
+    "price": "11.70",
+    "amount": "234.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-015_SoftLicence.xml",
+  "supplier_match": "vat_id",
+  "supplier": "SoftLicence s.r.o.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-015_SoftLicence.xml",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Software licenses consumed by IT department."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "ElektroMat s.r.o.",
+  "vendor_vat_id": "SK2024540232",
+  "vendor_ico": "45571002",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026700821",
+  "issue_date": "2026-10-25",
+  "due_date": "2026-11-08",
+  "iban": "SK8302000000001058258947",
+  "net": "185.00",
+  "vat": "42.55",
+  "total": "227.55",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Elektroinštalačný materiál – káble CYKY 3x2,5",
+    "qty": "100.00",
+    "price": "1.85",
+    "amount": "185.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-016_ElektroMat.xml",
+  "supplier_match": "vat_id",
+  "supplier": "ElektroMat s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "501",
+  "issues": [],
+  "ai": {
+   "id": "INV-016_ElektroMat.xml",
+   "cost_center": "VYR",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Electrical installation materials used in production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "501"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "SlovEnergia a.s.",
+  "vendor_vat_id": "SK2064503790",
+  "vendor_ico": null,
+  "customer_vat_id": "2120654321",
+  "invoice_number": "2026401297",
+  "issue_date": "2026-11-12",
+  "due_date": "2026-11-26",
+  "iban": "SK7309000000002712665963",
+  "net": "2595.16",
+  "vat": "596.89",
+  "total": "3192.05",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Dodávka elektriny - mesačná záloha",
+    "qty": "1.00",
+    "price": "2595.16",
+    "amount": "2595.16"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-017_SlovEnergia.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "SlovEnergia a.s.",
+  "default_cost_center": "VYR",
+  "default_account": "502",
+  "issues": [],
+  "ai": {
+   "id": "INV-017_SlovEnergia.pdf",
+   "cost_center": "VYR",
+   "account": "502",
+   "confidence": 1,
+   "reason": "Electricity energy consumed by production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "502"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "CloudNet Slovakia s.r.o.",
+  "vendor_vat_id": "SK2056674234",
+  "vendor_ico": null,
+  "customer_vat_id": "2120654321",
+  "invoice_number": "2026602231",
+  "issue_date": "2026-12-06",
+  "due_date": "2027-01-05",
+  "iban": "SK1009000000002188337768",
+  "net": "390.28",
+  "vat": "89.76",
+  "total": "580.04",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Cloud hosting - virtuálne servery",
+    "qty": "1.00",
+    "price": "125.23",
+    "amount": "125.23"
+   },
+   {
+    "desc": "Zálohovanie dát 2 TB",
+    "qty": "1.00",
+    "price": "265.05",
+    "amount": "265.05"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-018_CloudNet_Slovakia.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "CloudNet Slovakia s.r.o.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [
+   {
+    "code": "WRONG_TOTAL",
+    "message": "Net 390.28 + VAT 89.76 = 480.04, but invoice total is 580.04",
+    "severity": "high"
+   }
+  ],
+  "ai": {
+   "id": "INV-018_CloudNet_Slovakia.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Cloud hosting and data backup services for IT."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "KancelPlus s.r.o.",
+  "vendor_vat_id": "SK2091824960",
+  "vendor_ico": "32570984",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026303754",
+  "issue_date": "2026-12-04",
+  "due_date": "2026-12-18",
+  "iban": "SK4511000000002297778568",
+  "net": "1587.80",
+  "vat": "365.19",
+  "total": "1952.99",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Kancelársky papier A4, 80 g",
+    "qty": "2.00",
+    "price": "3.90",
+    "amount": "7.80"
+   },
+   {
+    "desc": "Tonery HP 59A",
+    "qty": "20.00",
+    "price": "79.00",
+    "amount": "1580.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-019_KancelPlus.xml",
+  "supplier_match": "vat_id",
+  "supplier": "KancelPlus s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "501",
+  "issues": [],
+  "ai": {
+   "id": "INV-019_KancelPlus.xml",
+   "cost_center": "ADM",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Office supplies consumed by administration."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "501"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "AutoServis Žilina s.r.o.",
+  "vendor_vat_id": "SK2044185988",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026504274",
+  "issue_date": "2026-10-19",
+  "due_date": "2026-11-02",
+  "iban": "SK2811000000002826606675",
+  "net": "1069.90",
+  "vat": "246.08",
+  "total": "1315.98",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Servisná prehliadka - Škoda Octavia",
+    "qty": "1.00",
+    "price": "465.47",
+    "amount": "465.47"
+   },
+   {
+    "desc": "Výmena zimných pneumatík",
+    "qty": "1.00",
+    "price": "604.43",
+    "amount": "604.43"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-020_AutoServis_Žilina.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "AutoServis Žilina s.r.o.",
+  "default_cost_center": "OBCH",
+  "default_account": "511",
+  "issues": [],
+  "ai": {
+   "id": "INV-020_AutoServis_Žilina.pdf",
+   "cost_center": "OBCH",
+   "account": "511",
+   "confidence": 1,
+   "reason": "Car service and tire change for company cars in sales."
+  },
+  "final_cost_center": "OBCH",
+  "final_account": "511"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "CleanPro s.r.o.",
+  "vendor_vat_id": "SK2031006419",
+  "vendor_ico": "54631297",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026705316",
+  "issue_date": "2026-10-12",
+  "due_date": "2026-10-26",
+  "iban": "SK1811000000004618310830",
+  "net": "640.00",
+  "vat": "147.20",
+  "total": "787.20",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Upratovanie kancelárií – mesačný paušál",
+    "qty": "1.00",
+    "price": "640.00",
+    "amount": "640.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-021_CleanPro.xml",
+  "supplier_match": "vat_id",
+  "supplier": "CleanPro s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-021_CleanPro.xml",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Cleaning service for office falls under administration cleaning."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "TeleSpoj a.s.",
+  "vendor_vat_id": "SK2039457980",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026406630",
+  "issue_date": "2026-11-07",
+  "due_date": "2026-11-21",
+  "iban": "SK6475000000002638142232",
+  "net": "484.02",
+  "vat": "111.32",
+  "total": "595.34",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Mobilné služby - firemný paušál",
+    "qty": "1.00",
+    "price": "248.77",
+    "amount": "248.77"
+   },
+   {
+    "desc": "Internet 1 Gb/s",
+    "qty": "1.00",
+    "price": "235.25",
+    "amount": "235.25"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-022_TeleSpoj.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "TeleSpoj a.s.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-022_TeleSpoj.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Mobile and internet services are IT telecom expenses."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Strojservis Hlohovec s.r.o.",
+  "vendor_vat_id": "SK207283413",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026307923",
+  "issue_date": "2026-11-29",
+  "due_date": "2026-12-29",
+  "iban": "SK1111000000003636115146",
+  "net": "446.00",
+  "vat": "102.58",
+  "total": "548.58",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Oprava CNC frézky - práca technika",
+    "qty": "4.00",
+    "price": "38.00",
+    "amount": "152.00"
+   },
+   {
+    "desc": "Náhradné diely - ložiská",
+    "qty": "12.00",
+    "price": "24.50",
+    "amount": "294.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-023_Strojservis_Hlohovec.pdf",
+  "supplier_match": "name",
+  "supplier": "Strojservis Hlohovec s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "511",
+  "issues": [
+   {
+    "code": "INVALID_VAT_ID",
+    "message": "Supplier VAT ID 'SK207283413' invalid or differs from master (SK2072834133)",
+    "severity": "medium"
+   }
+  ],
+  "ai": {
+   "id": "INV-023_Strojservis_Hlohovec.pdf",
+   "cost_center": "VYR",
+   "account": "511",
+   "confidence": 1,
+   "reason": "Machine repair and spare parts are production maintenance."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "511"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Hotel Tatry Business s.r.o.",
+  "vendor_vat_id": "SK2035696733",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026608681",
+  "issue_date": "2026-12-14",
+  "due_date": "2026-12-21",
+  "iban": "SK3411000000003043690239",
+  "net": "1780.00",
+  "vat": "89.00",
+  "total": "1869.00",
+  "vat_rate": "5.00",
+  "lines": [
+   {
+    "desc": "Ubytovanie - obchodná cesta",
+    "qty": "20.00",
+    "price": "89.00",
+    "amount": "1780.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-024_Hotel_Tatry_Business.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Hotel Tatry Business s.r.o.",
+  "default_cost_center": "OBCH",
+  "default_account": "512",
+  "issues": [],
+  "ai": {
+   "id": "INV-024_Hotel_Tatry_Business.pdf",
+   "cost_center": "OBCH",
+   "account": "512",
+   "confidence": 1,
+   "reason": "Hotel accommodation for business travel is sales travel."
+  },
+  "final_cost_center": "OBCH",
+  "final_account": "512"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Event s.r.o.",
+  "vendor_vat_id": "SK2080484040",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026809815",
+  "issue_date": "2026-10-07",
+  "due_date": "2026-10-21",
+  "iban": "SK0311000000004272958023",
+  "net": "803.91",
+  "vat": "184.90",
+  "total": "988.81",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Catering - stretnutie so zákazníkom",
+    "qty": "1.00",
+    "price": "803.91",
+    "amount": "803.91"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-025_Gastro_Event.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Gastro Event s.r.o.",
+  "default_cost_center": "OBCH",
+  "default_account": "513",
+  "issues": [],
+  "ai": {
+   "id": "INV-025_Gastro_Event.pdf",
+   "cost_center": "OBCH",
+   "account": "513",
+   "confidence": 1,
+   "reason": "Customer meeting catering is sales representation expense."
+  },
+  "final_cost_center": "OBCH",
+  "final_account": "513"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Účtovníctvo Plus s.r.o.",
+  "vendor_vat_id": "SK2061780955",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026410680",
+  "issue_date": "2026-10-21",
+  "due_date": "2026-11-04",
+  "iban": "SK1702000000004261372310",
+  "net": "390.00",
+  "vat": "89.70",
+  "total": "479.70",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Vedenie účtovníctva - mesačný paušál",
+    "qty": "1.00",
+    "price": "390.00",
+    "amount": "390.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-026_Účtovníctvo_Plus.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Účtovníctvo Plus s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-026_Účtovníctvo_Plus.pdf",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Accounting service belongs to administration services."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Chemika Slovakia s.r.o.",
+  "vendor_vat_id": "SK2046621819",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026811361",
+  "issue_date": "2026-10-11",
+  "due_date": "2026-11-10",
+  "iban": "SK4202000000001337604456",
+  "net": "817.60",
+  "vat": "188.05",
+  "total": "1005.65",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Priemyselné mazivo 20 l",
+    "qty": "12.00",
+    "price": "64.00",
+    "amount": "768.00"
+   },
+   {
+    "desc": "Čistiace prostriedky",
+    "qty": "4.00",
+    "price": "12.40",
+    "amount": "49.60"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-027_Chemika_Slovakia.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Chemika Slovakia s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "501",
+  "issues": [],
+  "ai": {
+   "id": "INV-027_Chemika_Slovakia.pdf",
+   "cost_center": "VYR",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Industrial lubricant and cleaning agents are production materials."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "501"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "Logistika Váh s.r.o.",
+  "vendor_vat_id": "SK2019159961",
+  "vendor_ico": "46472705",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026212374",
+  "issue_date": "2026-12-17",
+  "due_date": "2027-01-16",
+  "iban": "SK3109000000001934600231",
+  "net": "5040.00",
+  "vat": "1159.20",
+  "total": "6199.20",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Preprava tovaru – kamión Trnava–Brno",
+    "qty": "12.00",
+    "price": "420.00",
+    "amount": "5040.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-028_Logistika_Váh.xml",
+  "supplier_match": "vat_id",
+  "supplier": "Logistika Váh s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-028_Logistika_Váh.xml",
+   "cost_center": "VYR",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Freight of goods is production logistics service."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "SecureGuard SBS s.r.o.",
+  "vendor_vat_id": "SK2025581669",
+  "vendor_ico": "40165780",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026313401",
+  "issue_date": "2026-11-30",
+  "due_date": "2026-12-14",
+  "iban": "SK2956000000003706824496",
+  "net": "1450.00",
+  "vat": "333.50",
+  "total": "1783.50",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Strážna služba – objekt Priemyselná",
+    "qty": "1.00",
+    "price": "1450.00",
+    "amount": "1450.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-029_SecureGuard_SBS.xml",
+  "supplier_match": "vat_id",
+  "supplier": "SecureGuard SBS s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-029_SecureGuard_SBS.xml",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Security guard service is administration security expense."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "SoftLicence s.r.o.",
+  "vendor_vat_id": "SK2082200537",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026314159",
+  "issue_date": "2026-10-03",
+  "due_date": "2026-10-17",
+  "iban": "SK8756000000003692677651",
+  "net": "46.80",
+  "vat": "9.36",
+  "total": "56.16",
+  "vat_rate": "20.00",
+  "lines": [
+   {
+    "desc": "Licencie Microsoft 365 Business Standard",
+    "qty": "4.00",
+    "price": "11.70",
+    "amount": "46.80"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-030_SoftLicence_SCAN.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "SoftLicence s.r.o.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [
+   {
+    "code": "WRONG_VAT_RATE",
+    "message": "VAT rate 20.00 % is not a valid Slovak rate (23/19/5/0 %)",
+    "severity": "high"
+   }
+  ],
+  "ai": {
+   "id": "INV-030_SoftLicence_SCAN.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Software licenses are IT services."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "ElektroMat s.r.o.",
+  "vendor_vat_id": "SK2024540232",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026700922",
+  "issue_date": "2026-12-11",
+  "due_date": "2026-12-25",
+  "iban": "SK8302000000001058258947",
+  "net": "185.00",
+  "vat": "42.55",
+  "total": "227.55",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Elektroinstalačný materiál - káble CYKY 3x",
+    "qty": "100.00",
+    "price": "1.85",
+    "amount": "185.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-031_ElektroMat.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "ElektroMat s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "501",
+  "issues": [],
+  "ai": {
+   "id": "INV-031_ElektroMat.pdf",
+   "cost_center": "VYR",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Production material like cables consumed by production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "501"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "SlovEnergia a.s.",
+  "vendor_vat_id": "SK2064503790",
+  "vendor_ico": null,
+  "customer_vat_id": "2120654321",
+  "invoice_number": "2026401916",
+  "issue_date": "2026-12-07",
+  "due_date": "2026-12-21",
+  "iban": "SK7309000000002712665963",
+  "net": "2053.67",
+  "vat": "472.34",
+  "total": "2526.01",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Dodávka elektriny - mesačná záloha",
+    "qty": "1.00",
+    "price": "2053.67",
+    "amount": "2053.67"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-032_SlovEnergia.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "SlovEnergia a.s.",
+  "default_cost_center": "VYR",
+  "default_account": "502",
+  "issues": [],
+  "ai": {
+   "id": "INV-032_SlovEnergia.pdf",
+   "cost_center": "VYR",
+   "account": "502",
+   "confidence": 1,
+   "reason": "Electricity energy consumed by production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "502"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "CloudNet Slovakia s.r.o.",
+  "vendor_vat_id": "SK2056674234",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026602474",
+  "issue_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "iban": "SK1009000000002188337768",
+  "net": "892.07",
+  "vat": "205.18",
+  "total": "1097.25",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Cloud hosting - virtuálne servery",
+    "qty": "1.00",
+    "price": "562.47",
+    "amount": "562.47"
+   },
+   {
+    "desc": "Zálohovanie dát 2 TB",
+    "qty": "1.00",
+    "price": "329.60",
+    "amount": "329.60"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-033_CloudNet_Slovakia.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "CloudNet Slovakia s.r.o.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-033_CloudNet_Slovakia.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Cloud hosting and data backup are IT services."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "KancelPlus s.r.o.",
+  "vendor_vat_id": "SK2091824960",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026303964",
+  "issue_date": "2026-10-24",
+  "due_date": "2026-11-07",
+  "iban": "SK4511000000002297778568",
+  "net": "868.00",
+  "vat": "199.64",
+  "total": "1067.64",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Kancelársky papier A4, 80 g",
+    "qty": "20.00",
+    "price": "3.90",
+    "amount": "78.00"
+   },
+   {
+    "desc": "Tonery HP 59A",
+    "qty": "10.00",
+    "price": "79.00",
+    "amount": "790.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-034_KancelPlus_SCAN.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "KancelPlus s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "501",
+  "issues": [],
+  "ai": {
+   "id": "INV-034_KancelPlus_SCAN.pdf",
+   "cost_center": "ADM",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Office supplies like paper and toner consumed by administration."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "501"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "AutoServis Žilina s.r.o.",
+  "vendor_vat_id": "SK2044185988",
+  "vendor_ico": "51939465",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026504170",
+  "issue_date": "2026-10-08",
+  "due_date": "2026-10-22",
+  "iban": "SK2811000000002826606675",
+  "net": "719.11",
+  "vat": "165.40",
+  "total": "884.51",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Servisná prehliadka – Škoda Octavia",
+    "qty": "1.00",
+    "price": "273.55",
+    "amount": "273.55"
+   },
+   {
+    "desc": "Výmena zimných pneumatík",
+    "qty": "1.00",
+    "price": "445.56",
+    "amount": "445.56"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-035_AutoServis_Žilina.xml",
+  "supplier_match": "vat_id",
+  "supplier": "AutoServis Žilina s.r.o.",
+  "default_cost_center": "OBCH",
+  "default_account": "511",
+  "issues": [],
+  "ai": {
+   "id": "INV-035_AutoServis_Žilina.xml",
+   "cost_center": "OBCH",
+   "account": "511",
+   "confidence": 1,
+   "reason": "Car service and tire change for company cars used by sales."
+  },
+  "final_cost_center": "OBCH",
+  "final_account": "511"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "CleanPro s.r.o.",
+  "vendor_vat_id": "SK2031006419",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026705133",
+  "issue_date": "2026-11-26",
+  "due_date": "2026-11-16",
+  "iban": "SK1811000000004618310830",
+  "net": "640.00",
+  "vat": "147.20",
+  "total": "787.20",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Upratovanie kancelárií - mesačný paušál",
+    "qty": "1.00",
+    "price": "640.00",
+    "amount": "640.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-036_CleanPro.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "CleanPro s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [
+   {
+    "code": "DUE_BEFORE_ISSUE",
+    "message": "Due date 2026-11-16 is before issue date 2026-11-26",
+    "severity": "medium"
+   }
+  ],
+  "ai": {
+   "id": "INV-036_CleanPro.pdf",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Office cleaning service consumed by administration."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "TeleSpoj a.s.",
+  "vendor_vat_id": "SK2039457980",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026406519",
+  "issue_date": "2026-10-22",
+  "due_date": "2026-11-05",
+  "iban": "SK6475000000002638142232",
+  "net": "794.25",
+  "vat": "182.68",
+  "total": "976.93",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Mobilné služby - firemný paušál",
+    "qty": "1.00",
+    "price": "231.28",
+    "amount": "231.28"
+   },
+   {
+    "desc": "Internet 1 Gb/s",
+    "qty": "1.00",
+    "price": "562.97",
+    "amount": "562.97"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-037_TeleSpoj.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "TeleSpoj a.s.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-037_TeleSpoj.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Telecom and internet services consumed by IT."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "Strojservis Hlohovec s.r.o.",
+  "vendor_vat_id": "SK2072834133",
+  "vendor_ico": "42545009",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026307463",
+  "issue_date": "2026-11-22",
+  "due_date": "2026-12-22",
+  "iban": "SK1111000000003636115146",
+  "net": "956.00",
+  "vat": "219.88",
+  "total": "1175.88",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Oprava CNC frézky – práca technika",
+    "qty": "20.00",
+    "price": "38.00",
+    "amount": "760.00"
+   },
+   {
+    "desc": "Náhradné diely – ložiská",
+    "qty": "8.00",
+    "price": "24.50",
+    "amount": "196.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-038_Strojservis_Hlohovec.xml",
+  "supplier_match": "vat_id",
+  "supplier": "Strojservis Hlohovec s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "511",
+  "issues": [],
+  "ai": {
+   "id": "INV-038_Strojservis_Hlohovec.xml",
+   "cost_center": "VYR",
+   "account": "511",
+   "confidence": 1,
+   "reason": "Machine repair and spare parts consumed by production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "511"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Tatry Business",
+  "vendor_vat_id": "SK2035696733",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026608445",
+  "issue_date": "2026-11-16",
+  "due_date": "2026-11-23",
+  "iban": "SK3411000000003043690239",
+  "net": "267.00",
+  "vat": "13.35",
+  "total": "280.35",
+  "vat_rate": "5.00",
+  "lines": [
+   {
+    "desc": "Ubytovanie - obchodná cesta",
+    "qty": "3.00",
+    "price": "89.00",
+    "amount": "267.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-039_Hotel_Tatry_Business.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Hotel Tatry Business s.r.o.",
+  "default_cost_center": "OBCH",
+  "default_account": "512",
+  "issues": [],
+  "ai": {
+   "id": "INV-039_Hotel_Tatry_Business.pdf",
+   "cost_center": "OBCH",
+   "account": "512",
+   "confidence": 1,
+   "reason": "Hotel accommodation for business travel by sales."
+  },
+  "final_cost_center": "OBCH",
+  "final_account": "512"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "Gastro Event s.r.o.",
+  "vendor_vat_id": "SK2080484040",
+  "vendor_ico": "33295517",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026809138",
+  "issue_date": "2026-10-12",
+  "due_date": "2026-10-26",
+  "iban": "SK0311000000004272958023",
+  "net": "825.30",
+  "vat": "189.82",
+  "total": "1015.12",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Catering – stretnutie so zákazníkom",
+    "qty": "1.00",
+    "price": "825.30",
+    "amount": "825.30"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-040_Gastro_Event.xml",
+  "supplier_match": "vat_id",
+  "supplier": "Gastro Event s.r.o.",
+  "default_cost_center": "OBCH",
+  "default_account": "513",
+  "issues": [],
+  "ai": {
+   "id": "INV-040_Gastro_Event.xml",
+   "cost_center": "OBCH",
+   "account": "513",
+   "confidence": 1,
+   "reason": "Customer meeting catering consumed by sales."
+  },
+  "final_cost_center": "OBCH",
+  "final_account": "513"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "Účtovníctvo Plus s.r.o.",
+  "vendor_vat_id": "SK2061780955",
+  "vendor_ico": "49059266",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026410938",
+  "issue_date": "2026-11-26",
+  "due_date": "2026-12-10",
+  "iban": "SK1702000000004261372310",
+  "net": "390.00",
+  "vat": "89.70",
+  "total": "479.70",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Vedenie účtovníctva – mesačný paušál",
+    "qty": "1.00",
+    "price": "390.00",
+    "amount": "390.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-041_Účtovníctvo_Plus.xml",
+  "supplier_match": "vat_id",
+  "supplier": "Účtovníctvo Plus s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-041_Účtovníctvo_Plus.xml",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Accounting service consumed by administration department."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Chemika Slovakia s.r.o.",
+  "vendor_vat_id": "SK2046621819",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026811306",
+  "issue_date": "2026-12-06",
+  "due_date": "2027-01-05",
+  "iban": "SK3683600000007252951619",
+  "net": "1304.80",
+  "vat": "300.10",
+  "total": "1604.90",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Priemyselné mazivo 20 l",
+    "qty": "20.00",
+    "price": "64.00",
+    "amount": "1280.00"
+   },
+   {
+    "desc": "Čistiace prostriedky",
+    "qty": "2.00",
+    "price": "12.40",
+    "amount": "24.80"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-042_Chemika_Slovakia.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Chemika Slovakia s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "501",
+  "issues": [
+   {
+    "code": "IBAN_CHANGED",
+    "message": "IBAN SK3683600000007252951619 differs from known supplier IBAN – possible fraud, verify by phone",
+    "severity": "critical"
+   }
+  ],
+  "ai": {
+   "id": "INV-042_Chemika_Slovakia.pdf",
+   "cost_center": "VYR",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Industrial lubricant and cleaning materials used in production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "501"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Logistika Váh s.r.o.",
+  "vendor_vat_id": "SK2019159961",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026212638",
+  "issue_date": "2026-10-10",
+  "due_date": "2026-11-09",
+  "iban": "SK3109000000001934600231",
+  "net": "3360.00",
+  "vat": "772.80",
+  "total": "4132.80",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Preprava tovaru - kamión Trnava-Brno",
+    "qty": "8.00",
+    "price": "420.00",
+    "amount": "3360.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-043_Logistika_Váh.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Logistika Váh s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-043_Logistika_Váh.pdf",
+   "cost_center": "VYR",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Freight of goods related to production department."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "SecureGuard SBS s.r.o.",
+  "vendor_vat_id": "SK2025581669",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026313752",
+  "issue_date": "2026-12-16",
+  "due_date": "2026-12-30",
+  "iban": "SK2956000000003706824496",
+  "net": "1450.00",
+  "vat": "333.50",
+  "total": "1783.50",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Strážna služba - objekt Priemyselná",
+    "qty": "1.00",
+    "price": "1450.00",
+    "amount": "1450.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-044_SecureGuard_SBS.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "SecureGuard SBS s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-044_SecureGuard_SBS.pdf",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Security guard service consumed by administration."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "SoftLicence s.r.o.",
+  "vendor_vat_id": "SK2082200537",
+  "vendor_ico": null,
+  "customer_vat_id": "2120654321",
+  "invoice_number": "2026314418",
+  "issue_date": "2026-11-09",
+  "due_date": "2026-11-23",
+  "iban": "SK8756000000003692677651",
+  "net": "35.10",
+  "vat": "8.07",
+  "total": "43.17",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Licencie Microsoft 365 Business Standard",
+    "qty": "3.00",
+    "price": "11.70",
+    "amount": "35.10"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-045_SoftLicence.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "SoftLicence s.r.o.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-045_SoftLicence.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Software licenses consumed by IT department."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "CleanPro s.r.o.",
+  "vendor_vat_id": "SK2031006419",
+  "vendor_ico": "54631297",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026705661",
+  "issue_date": "2026-12-08",
+  "due_date": "2026-12-22",
+  "iban": "SK1811000000004618310830",
+  "net": "640.00",
+  "vat": "147.20",
+  "total": "787.20",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Upratovanie kancelárií – mesačný paušál",
+    "qty": "1.00",
+    "price": "640.00",
+    "amount": "640.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-046_CleanPro.xml",
+  "supplier_match": "vat_id",
+  "supplier": "CleanPro s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-046_CleanPro.xml",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Office cleaning service consumed by administration."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "SoftLicence s.r.o.",
+  "vendor_vat_id": "SK2082200537",
+  "vendor_ico": null,
+  "customer_vat_id": "2120654321",
+  "invoice_number": "2026314826",
+  "issue_date": "2026-11-20",
+  "due_date": "2026-12-04",
+  "iban": "SK8756000000003692677651",
+  "net": "23.40",
+  "vat": "5.38",
+  "total": "28.78",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Licencie Microsoft 365 Business Standard",
+    "qty": "2.00",
+    "price": "11.70",
+    "amount": "23.40"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-047_SoftLicence.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "SoftLicence s.r.o.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-047_SoftLicence.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Software licenses consumed by IT department."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "SoftLicence s.r.o.",
+  "vendor_vat_id": "SK2082200537",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026314609",
+  "issue_date": "2026-10-17",
+  "due_date": "2026-10-31",
+  "iban": "SK8756000000003692677651",
+  "net": "35.10",
+  "vat": "8.07",
+  "total": "43.17",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Licencie Microsoft 365 Business Standard",
+    "qty": "3.00",
+    "price": "11.70",
+    "amount": "35.10"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-048_SoftLicence.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "SoftLicence s.r.o.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-048_SoftLicence.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Software licenses consumed by IT department."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "CleanPro s.r.o.",
+  "vendor_vat_id": "SK2031006419",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026705723",
+  "issue_date": "2026-12-14",
+  "due_date": "2026-12-28",
+  "iban": "SK1811000000004618310830",
+  "net": "640.00",
+  "vat": "147.20",
+  "total": "787.20",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Upratovanie kancelárií - mesačný paušál",
+    "qty": "1.00",
+    "price": "640.00",
+    "amount": "640.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-049_CleanPro.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "CleanPro s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-049_CleanPro.pdf",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Office cleaning service consumed by administration."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "Hotel Tatry Business s.r.o.",
+  "vendor_vat_id": "SK2035696733",
+  "vendor_ico": "32075119",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026608240",
+  "issue_date": "2026-11-25",
+  "due_date": "2026-12-02",
+  "iban": "SK3411000000003043690239",
+  "net": "267.00",
+  "vat": "13.35",
+  "total": "280.35",
+  "vat_rate": "5.00",
+  "lines": [
+   {
+    "desc": "Ubytovanie – obchodná cesta",
+    "qty": "3.00",
+    "price": "89.00",
+    "amount": "267.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-050_Hotel_Tatry_Business.xml",
+  "supplier_match": "vat_id",
+  "supplier": "Hotel Tatry Business s.r.o.",
+  "default_cost_center": "OBCH",
+  "default_account": "512",
+  "issues": [],
+  "ai": {
+   "id": "INV-050_Hotel_Tatry_Business.xml",
+   "cost_center": "OBCH",
+   "account": "512",
+   "confidence": 1,
+   "reason": "Accommodation for business travel by sales department."
+  },
+  "final_cost_center": "OBCH",
+  "final_account": "512"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "Účtovníctvo Plus s.r.o.",
+  "vendor_vat_id": "SK2061780955",
+  "vendor_ico": "49059266",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026410634",
+  "issue_date": "2026-10-13",
+  "due_date": "2026-10-27",
+  "iban": "SK1702000000004261372310",
+  "net": "390.00",
+  "vat": "89.70",
+  "total": "479.70",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Vedenie účtovníctva – mesačný paušál",
+    "qty": "1.00",
+    "price": "390.00",
+    "amount": "427.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-051_Účtovníctvo_Plus.xml",
+  "supplier_match": "vat_id",
+  "supplier": "Účtovníctvo Plus s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [
+   {
+    "code": "LINE_MATH_ERROR",
+    "message": "Line items sum 427.00 / qty×price mismatch vs net 390.00",
+    "severity": "medium"
+   }
+  ],
+  "ai": {
+   "id": "INV-051_Účtovníctvo_Plus.xml",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Accounting service consumed by administration department."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "Hotel Tatry Business s.r.o.",
+  "vendor_vat_id": "SK2035696733",
+  "vendor_ico": "32075119",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026608607",
+  "issue_date": "2026-11-01",
+  "due_date": "2026-11-08",
+  "iban": "SK3411000000003043690239",
+  "net": "267.00",
+  "vat": "13.35",
+  "total": "280.35",
+  "vat_rate": "5.00",
+  "lines": [
+   {
+    "desc": "Ubytovanie – obchodná cesta",
+    "qty": "3.00",
+    "price": "89.00",
+    "amount": "267.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-052_Hotel_Tatry_Business.xml",
+  "supplier_match": "vat_id",
+  "supplier": "Hotel Tatry Business s.r.o.",
+  "default_cost_center": "OBCH",
+  "default_account": "512",
+  "issues": [],
+  "ai": {
+   "id": "INV-052_Hotel_Tatry_Business.xml",
+   "cost_center": "OBCH",
+   "account": "512",
+   "confidence": 1,
+   "reason": "Accommodation for business travel consumed by sales."
+  },
+  "final_cost_center": "OBCH",
+  "final_account": "512"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "Strojservis Hlohovec s.r.o.",
+  "vendor_vat_id": "SK2072834133",
+  "vendor_ico": "42545009",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026307917",
+  "issue_date": "2026-12-15",
+  "due_date": "2027-01-14",
+  "iban": "SK1111000000003636115146",
+  "net": "429.00",
+  "vat": "98.67",
+  "total": "527.67",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Oprava CNC frézky – práca technika",
+    "qty": "10.00",
+    "price": "38.00",
+    "amount": "380.00"
+   },
+   {
+    "desc": "Náhradné diely – ložiská",
+    "qty": "2.00",
+    "price": "24.50",
+    "amount": "49.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-053_Strojservis_Hlohovec.xml",
+  "supplier_match": "vat_id",
+  "supplier": "Strojservis Hlohovec s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "511",
+  "issues": [],
+  "ai": {
+   "id": "INV-053_Strojservis_Hlohovec.xml",
+   "cost_center": "VYR",
+   "account": "511",
+   "confidence": 1,
+   "reason": "Machine repair and parts consumed by production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "511"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "TeleSpoj a.s.",
+  "vendor_vat_id": "SK2039457980",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026406825",
+  "issue_date": "2026-12-04",
+  "due_date": "2026-12-18",
+  "iban": "SK6475000000002638142232",
+  "net": "879.18",
+  "vat": "202.21",
+  "total": "1081.39",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Mobilné služby - firemný paušál",
+    "qty": "1.00",
+    "price": "681.15",
+    "amount": "681.15"
+   },
+   {
+    "desc": "Internet 1 Gb/s",
+    "qty": "1.00",
+    "price": "198.03",
+    "amount": "198.03"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-054_TeleSpoj.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "TeleSpoj a.s.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-054_TeleSpoj.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Telecom and internet services consumed by IT."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "CleanPro s.r.o.",
+  "vendor_vat_id": "SK2031006419",
+  "vendor_ico": "54631297",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026705472",
+  "issue_date": "2026-11-26",
+  "due_date": "2026-12-10",
+  "iban": "SK1811000000004618310830",
+  "net": "640.00",
+  "vat": "147.20",
+  "total": "787.20",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Upratovanie kancelárií – mesačný paušál",
+    "qty": "1.00",
+    "price": "640.00",
+    "amount": "640.00"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-055_CleanPro.xml",
+  "supplier_match": "vat_id",
+  "supplier": "CleanPro s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-055_CleanPro.xml",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Office cleaning service consumed by administration."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "SoftLicence s.r.o.",
+  "vendor_vat_id": "SK2082200537",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026314625",
+  "issue_date": "2026-12-17",
+  "due_date": "2026-12-31",
+  "iban": "SK8756000000003692677651",
+  "net": "234.00",
+  "vat": "53.82",
+  "total": "287.82",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Licencie Microsoft 365 Business Standard",
+    "qty": "20.00",
+    "price": "11.70",
+    "amount": "234.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-056_SoftLicence.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "SoftLicence s.r.o.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-056_SoftLicence.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Software licenses consumed by IT department."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "CloudNet Slovakia s.r.o.",
+  "vendor_vat_id": "SK2056674234",
+  "vendor_ico": null,
+  "customer_vat_id": "2120654321",
+  "invoice_number": "2026602660",
+  "issue_date": "2026-12-10",
+  "due_date": "2027-01-09",
+  "iban": "SK1009000000002188337768",
+  "net": "756.30",
+  "vat": "173.95",
+  "total": "930.25",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Cloud hosting - virtuálne servery",
+    "qty": "1.00",
+    "price": "601.42",
+    "amount": "601.42"
+   },
+   {
+    "desc": "Zálohovanie dát 2 TB",
+    "qty": "1.00",
+    "price": "154.88",
+    "amount": "154.88"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-057_CloudNet_Slovakia.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "CloudNet Slovakia s.r.o.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-057_CloudNet_Slovakia.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Cloud hosting and backup consumed by IT."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "ElektroMat s.r.o.",
+  "vendor_vat_id": "SK2024540232",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026700858",
+  "issue_date": "2026-11-29",
+  "due_date": "2026-12-13",
+  "iban": "SK8302000000001058258947",
+  "net": "555.00",
+  "vat": "127.65",
+  "total": "682.65",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Elektroinstalačný materiál - káble CYKY 3x",
+    "qty": "300.00",
+    "price": "1.85",
+    "amount": "555.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-058_ElektroMat.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "ElektroMat s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "501",
+  "issues": [],
+  "ai": {
+   "id": "INV-058_ElektroMat.pdf",
+   "cost_center": "VYR",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Electrical materials consumed by production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "501"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "Chemika Slovakia s.r.o.",
+  "vendor_vat_id": "SK2046621819",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026811944",
+  "issue_date": "2026-12-07",
+  "due_date": "2027-01-06",
+  "iban": "SK4202000000001337604456",
+  "net": "468.80",
+  "vat": "107.82",
+  "total": "576.62",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Priemyselné mazivo 20 l",
+    "qty": "5.00",
+    "price": "64.00",
+    "amount": "320.00"
+   },
+   {
+    "desc": "Čistiace prostriedky",
+    "qty": "12.00",
+    "price": "12.40",
+    "amount": "148.80"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-059_Chemika_Slovakia.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "Chemika Slovakia s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "501",
+  "issues": [],
+  "ai": {
+   "id": "INV-059_Chemika_Slovakia.pdf",
+   "cost_center": "VYR",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Industrial lubricants and cleaning for production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "501"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "TeleSpoj a.s.",
+  "vendor_vat_id": "SK2039457980",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026406610",
+  "issue_date": "2026-11-20",
+  "due_date": "2026-12-04",
+  "iban": "SK6475000000002638142232",
+  "net": "1196.83",
+  "vat": "275.27",
+  "total": "1472.10",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Mobilné služby - firemný paušál",
+    "qty": "1.00",
+    "price": "324.96",
+    "amount": "324.96"
+   },
+   {
+    "desc": "Internet 1 Gb/s",
+    "qty": "1.00",
+    "price": "871.87",
+    "amount": "871.87"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-060_TeleSpoj_SCAN.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "TeleSpoj a.s.",
+  "default_cost_center": "IT",
+  "default_account": "518",
+  "issues": [],
+  "ai": {
+   "id": "INV-060_TeleSpoj_SCAN.pdf",
+   "cost_center": "IT",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Telecom and internet services consumed by IT."
+  },
+  "final_cost_center": "IT",
+  "final_account": "518"
+ },
+ {
+  "source": "pdf-docintel",
+  "vendor_name": "CleanPro s.r.o.",
+  "vendor_vat_id": "SK2031006419",
+  "vendor_ico": null,
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026705879",
+  "issue_date": "2026-10-06",
+  "due_date": "2026-10-20",
+  "iban": "SK1811000000004618310830",
+  "net": "640.00",
+  "vat": "147.20",
+  "total": "787.20",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Upratovanie kancelárií - mesačný paušál",
+    "qty": "1.00",
+    "price": "640.00",
+    "amount": "640.00"
+   }
+  ],
+  "confidence": 1,
+  "file": "INV-061_CleanPro.pdf",
+  "supplier_match": "vat_id",
+  "supplier": "CleanPro s.r.o.",
+  "default_cost_center": "ADM",
+  "default_account": "518",
+  "issues": [
+   {
+    "code": "DUPLICATE",
+    "message": "Same supplier + invoice number already received (INV-006_CleanPro.pdf)",
+    "severity": "critical"
+   }
+  ],
+  "ai": {
+   "id": "INV-061_CleanPro.pdf",
+   "cost_center": "ADM",
+   "account": "518",
+   "confidence": 1,
+   "reason": "Cleaning service consumed by administration department."
+  },
+  "final_cost_center": "ADM",
+  "final_account": "518"
+ },
+ {
+  "source": "peppol-ubl",
+  "vendor_name": "Chemika Slovakia s.r.o.",
+  "vendor_vat_id": "SK2046621819",
+  "vendor_ico": "49726955",
+  "customer_vat_id": "SK2120654321",
+  "invoice_number": "2026811361",
+  "issue_date": "2026-10-11",
+  "due_date": "2026-11-10",
+  "iban": "SK4202000000001337604456",
+  "net": "817.60",
+  "vat": "188.05",
+  "total": "1005.65",
+  "vat_rate": "23.00",
+  "lines": [
+   {
+    "desc": "Priemyselné mazivo 20 l",
+    "qty": "12.00",
+    "price": "64.00",
+    "amount": "768.00"
+   },
+   {
+    "desc": "Čistiace prostriedky",
+    "qty": "4.00",
+    "price": "12.40",
+    "amount": "49.60"
+   }
+  ],
+  "confidence": 1.0,
+  "file": "INV-062_Chemika_Slovakia.xml",
+  "supplier_match": "vat_id",
+  "supplier": "Chemika Slovakia s.r.o.",
+  "default_cost_center": "VYR",
+  "default_account": "501",
+  "issues": [
+   {
+    "code": "DUPLICATE",
+    "message": "Same supplier + invoice number already received (INV-027_Chemika_Slovakia.pdf)",
+    "severity": "critical"
+   }
+  ],
+  "ai": {
+   "id": "INV-062_Chemika_Slovakia.xml",
+   "cost_center": "VYR",
+   "account": "501",
+   "confidence": 1,
+   "reason": "Industrial lubricant and cleaning materials used in production."
+  },
+  "final_cost_center": "VYR",
+  "final_account": "501"
+ }
+]

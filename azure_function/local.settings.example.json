@@ -1,0 +1,14 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "DI_ENDPOINT": "https://YOUR-DOCUMENT-INTELLIGENCE.cognitiveservices.azure.com/",
+    "DI_KEY": "",
+    "AOAI_ENDPOINT": "https://YOUR-AZURE-OPENAI.openai.azure.com/",
+    "AOAI_KEY": "",
+    "AOAI_DEPLOYMENT": "invoice-mini",
+    "AOAI_API_VERSION": "2024-12-01-preview",
+    "REMINDER_LANG": "en"
+  }
+}

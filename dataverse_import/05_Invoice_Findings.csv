@@ -1,0 +1,12 @@
+﻿Finding Name,Invoice,Code,Severity,Message,Finding Status
+WRONG_TOTAL – 2026303941,KancelPlus s.r.o. – 2026303941,WRONG_TOTAL,high,"Net 256.50 + VAT 59.00 = 315.50, but invoice total is 265.50",Open
+WRONG_VAT_RATE – 2026608527,Hotel Tatry Business s.r.o. – 2026608527,WRONG_VAT_RATE,high,VAT rate 20.00 % is not a valid Slovak rate (23/19/5/0 %),Open
+IBAN_CHANGED – 2026212286,Logistika Váh s.r.o. – 2026212286,IBAN_CHANGED,critical,"IBAN SK9383600000005675491100 differs from known supplier IBAN – possible fraud, verify by phone",Open
+WRONG_TOTAL – 2026602231,CloudNet Slovakia s.r.o. – 2026602231,WRONG_TOTAL,high,"Net 390.28 + VAT 89.76 = 480.04, but invoice total is 580.04",Open
+INVALID_VAT_ID – 2026307923,Strojservis Hlohovec s.r.o. – 2026307923,INVALID_VAT_ID,medium,Supplier VAT ID 'SK207283413' invalid or differs from master (SK2072834133),Open
+WRONG_VAT_RATE – 2026314159,SoftLicence s.r.o. – 2026314159,WRONG_VAT_RATE,high,VAT rate 20.00 % is not a valid Slovak rate (23/19/5/0 %),Open
+DUE_BEFORE_ISSUE – 2026705133,CleanPro s.r.o. – 2026705133,DUE_BEFORE_ISSUE,medium,Due date 2026-11-16 is before issue date 2026-11-26,Open
+IBAN_CHANGED – 2026811306,Chemika Slovakia s.r.o. – 2026811306,IBAN_CHANGED,critical,"IBAN SK3683600000007252951619 differs from known supplier IBAN – possible fraud, verify by phone",Open
+LINE_MATH_ERROR – 2026410634,Účtovníctvo Plus s.r.o. – 2026410634,LINE_MATH_ERROR,medium,Line items sum 427.00 / qty×price mismatch vs net 390.00,Open
+DUPLICATE – 2026705879,CleanPro s.r.o. – 2026705879,DUPLICATE,critical,Same supplier + invoice number already received (INV-006_CleanPro.pdf),Open
+DUPLICATE – 2026811361,Chemika Slovakia s.r.o. – 2026811361,DUPLICATE,critical,Same supplier + invoice number already received (INV-027_Chemika_Slovakia.pdf),Open

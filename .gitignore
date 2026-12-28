@@ -1,0 +1,8 @@
+.env
+local.settings.json
+cache/
+data_generated/
+solution_private/
+__pycache__/
+.pytest_cache/
+.venv/

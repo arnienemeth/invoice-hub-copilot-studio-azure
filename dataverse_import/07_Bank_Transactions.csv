@@ -1,0 +1,8 @@
+﻿Transaction Name,Booking Date,Amount EUR,Counterparty,Counterparty IBAN,Variable Symbol,Message,Match Status
+2026-12-22 Komfort Okná s.r.o. 7703.42,2026-12-22,7703.42,Komfort Okná s.r.o.,SK2202000000002477048878,20260145,Úhrada FA FV20260145,Unmatched
+2026-12-21 Gastro Trnava s.r.o. 1199.12,2026-12-21,1199.12,Gastro Trnava s.r.o.,SK8702000000004826308556,20260106,Úhrada FA FV20260106,Unmatched
+2026-12-20 Tech Hub Bratislava s.r.o. 2073.67,2026-12-20,2073.67,Tech Hub Bratislava s.r.o.,SK8702000000004990316447,20260048,Úhrada FA FV20260048,Unmatched
+2026-12-22 MetalForm Senica s.r.o. 4740.91,2026-12-22,4740.91,MetalForm Senica s.r.o.,SK5302000000001445347590,20260175,Úhrada FA FV20260175,Unmatched
+2026-12-18 Gastro Trnava s.r.o. 1955.01,2026-12-18,1955.01,Gastro Trnava s.r.o.,SK8202000000001489304073,20260108,Úhrada FA FV20260108,Unmatched
+2026-12-18 Danubia Logistics s.r.o. 1211.12,2026-12-18,1211.12,Danubia Logistics s.r.o.,SK6102000000003357763944,20260160,Úhrada FA FV20260160,Unmatched
+2026-12-21 Neznámy platiteľ s.r.o. 1250.00,2026-12-21,1250.00,Neznámy platiteľ s.r.o.,SK2709000000001234567890,,platba,Unmatched
