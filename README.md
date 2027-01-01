@@ -2,9 +2,13 @@
 
 Invoice Hub reads incoming invoices, checks them, sends them for approval in Microsoft Teams, watches unpaid customer invoices and answers finance questions in chat. It is built for small and medium companies that already use Microsoft 365.
 
-[![Watch the 3-minute demo](screenshots/demo-preview.png)](docs/invoice-hub-demo.mp4)
+## Watch the 3-minute demo
 
-**[Watch the 3-minute demo](docs/invoice-hub-demo.mp4)** (English captions)
+
+
+https://github.com/user-attachments/assets/bafa3cc4-1108-44b9-93ce-c39310d691a7
+
+
 
 ![Finance Overview dashboard](screenshots/power-app-dashboard.png)
 
